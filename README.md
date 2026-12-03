@@ -5,7 +5,7 @@
 - 🔭 Expertise
    - 🐘 PHP/Symfony/Laravel
    - 🐍 Python
-- 📫 Creator & memeber of: 
+- 🎲 Creator & memeber of: 
   - <a href="https://naderghanem.is-a.dev/">🎮 https://repair-retro.club</a>
 
 <!---
